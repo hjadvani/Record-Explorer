@@ -60,7 +60,11 @@ export default function Explorer() {
         <h1 className="font-heading text-3xl font-semibold tracking-tight text-balance text-foreground">
           Load records from any entity
         </h1>
-        <p className="max-w-[65ch] text-muted-foreground">
+        <p
+          className="max-w-[65ch] text-muted-foreground"
+          style={{
+            color: "#D92074"
+          }}>
           Enter an entity name and run the query to browse its records in a live table.
         </p>
       </header>
