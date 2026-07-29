@@ -16,3 +16,4 @@ data-model.json
 .DS_Store
 *.tmp
 /app.json
+.unify-installing

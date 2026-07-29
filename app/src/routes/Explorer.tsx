@@ -56,14 +56,17 @@ export default function Explorer() {
             Record Explorer
           </span>
         </div>
-        <h1 className="font-heading text-3xl font-semibold tracking-tight text-foreground">
+        <h1
+          className="font-heading text-3xl font-semibold tracking-tight text-foreground"
+          style={{
+            color: "#1E39CE"
+          }}>
           Load records from any entity
         </h1>
         <p className="max-w-[65ch] text-muted-foreground">
           Enter an entity name and run the query to browse its records in a live table.
         </p>
       </header>
-
       <form
         onSubmit={handleSubmit}
         className="flex flex-col gap-4 rounded-xl border border-border bg-card p-5 sm:flex-row sm:items-end"
@@ -112,7 +115,6 @@ export default function Explorer() {
           Load
         </Button>
       </form>
-
       <section className="flex flex-col gap-4">
         {isPending ? (
           <div className="flex flex-col gap-3">
@@ -187,5 +189,5 @@ export default function Explorer() {
         ) : null}
       </section>
     </div>
-  )
+  );
 }
