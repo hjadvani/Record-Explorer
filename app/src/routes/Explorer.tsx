@@ -16,6 +16,7 @@ import { useRecords } from '@/data'
 
 const PAGE_SIZES = [10, 25, 50, 100] as const
 const DEFAULT_PAGE_SIZE = 25
+const QUICK_ENTITIES = ['accounts', 'contacts', 'orders', 'products'] as const
 
 export default function Explorer() {
   const { run, rows, total, isPending, error, reset } = useRecords()
@@ -179,8 +180,22 @@ export default function Explorer() {
             <Search className="size-8 text-muted-foreground" />
             <p className="font-medium text-foreground">Ready when you are</p>
             <p className="max-w-sm text-sm text-muted-foreground">
-              Enter an entity name above and press Load to fetch its records.
+              Enter an entity name above and press Load to fetch its records, or start with one of
+              these:
             </p>
+            <div className="mt-2 flex flex-wrap justify-center gap-2">
+              {QUICK_ENTITIES.map((name) => (
+                <Button
+                  key={name}
+                  type="button"
+                  variant="secondary"
+                  size="sm"
+                  onClick={() => setEntity(name)}
+                >
+                  {name}
+                </Button>
+              ))}
+            </div>
           </div>
         ) : null}
       </section>
