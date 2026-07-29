@@ -56,12 +56,7 @@ export default function Explorer() {
             Record Explorer
           </span>
         </div>
-        <h1
-          className="font-heading text-3xl font-semibold tracking-tight text-foreground"
-          style={{
-            color: "#1E39CE",
-            backgroundColor: "#CC3333"
-          }}>
+        <h1 className="font-heading text-3xl font-semibold tracking-tight text-balance text-foreground">
           Load records from any entity
         </h1>
         <p className="max-w-[65ch] text-muted-foreground">
