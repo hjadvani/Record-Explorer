@@ -59,7 +59,8 @@ export default function Explorer() {
         <h1
           className="font-heading text-3xl font-semibold tracking-tight text-foreground"
           style={{
-            color: "#1E39CE"
+            color: "#1E39CE",
+            backgroundColor: "#CC3333"
           }}>
           Load records from any entity
         </h1>
